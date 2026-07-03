@@ -1,0 +1,17 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Local secrets / config
+.env
+
+# Artifacts captured during runs
+artifacts/*.png
+artifacts/*.zip
+!artifacts/.gitkeep
+
+# OS noise
+.DS_Store
+Thumbs.db

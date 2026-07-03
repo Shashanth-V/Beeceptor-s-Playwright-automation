@@ -1,0 +1,26 @@
+{
+  "name": "beeceptor-http-callout-automation",
+  "version": "1.0.0",
+  "description": "End-to-end Playwright automation for Beeceptor's HTTP Callout proxy rule: create/reuse an endpoint, configure the callout, trigger it, verify it fired, and clean up.",
+  "main": "tests/beeceptor-callout.spec.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "beeceptor",
+    "http-callout",
+    "playwright",
+    "automation",
+    "api-testing"
+  ],
+  "author": "shashi",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5"
+  }
+}
